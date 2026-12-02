@@ -72,3 +72,17 @@ TEST(GuessTest, incorrectGuess){
 	ASSERT_EQ(1, actual);
  }
 
+ TEST(DistanceTest, blank_guess){
+	Werd object("Secret");
+	unsigned int actual = object.distance("");
+	ASSERT_EQ(6, actual);
+ }
+
+ TEST(DistanceTest, blank_secret){
+	Werd object("");
+	unsigned int actual = object.distance("Secret");
+	ASSERT_EQ(0, actual);
+ }
+
+ 
+
